@@ -45,8 +45,14 @@ Can momentum and macro signals improve on simply holding every US sector equally
 
 ---
 
+
 ## How to Run
 
 ```bash
 pip install -r requirements.txt
-python backtest.py
+python sector-etf-ml-backtest.py
+```
+
+The script prints the results and saves a formatted Excel workbook. Results may shift slightly as Yahoo Finance revises its data.
+
+*For research and education only. Not investment advice.*
