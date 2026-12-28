@@ -16,7 +16,7 @@ from openpyxl.utils import get_column_letter
 # 1. Configuration (Single Source of Truth)
 # ==========================================
 start_date = "2000-01-01"
-end_date = "2027-01-01"
+end_date = "2026-12-28"
 risk_free_rate = 0.04       # 4% annual risk-free rate assumption
 min_weight = 0.02           # 2% min per active sector
 max_weight = 0.17           # 17% max per active sector
