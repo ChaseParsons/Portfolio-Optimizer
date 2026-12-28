@@ -48,5 +48,5 @@ Can momentum and macro signals improve on simply holding every US sector equally
 ## How to Run
 
 ```bash
-pip install numpy pandas yfinance scipy scikit-learn openpyxl
-python Portfolio-Optimizer-New.py
+pip install -r requirements.txt
+python backtest.py
