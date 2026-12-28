@@ -25,7 +25,7 @@ min_history_weeks = 156     # Require 3 years of weekly data before including a 
 tc_bps = 5.0                # One-way transaction cost in basis points (0.05%)
 tc_rate = tc_bps / 10000.0
 alphas = np.logspace(-1, 4, 20)  # Tuned strictly on training data via TimeSeriesSplit
-output_path = "/Users/chaseparsons/Desktop/sector_performance.xlsx"
+output_path = "output_path = "sector_performance.xlsx"
 
 bounds_label = f"{min_weight*100:.0f}% Min / {max_weight*100:.0f}% Max"
 
